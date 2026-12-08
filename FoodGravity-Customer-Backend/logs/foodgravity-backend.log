@@ -1,0 +1,6 @@
+2026-12-08T00:18:23.970+05:30  INFO 27676 --- [FoodGravity-Customer-Backend] [RMI TCP Connection(92)-10.65.199.119] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-12-08T00:18:24.019+05:30  INFO 27676 --- [FoodGravity-Customer-Backend] [RMI TCP Connection(92)-10.65.199.119] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-08T00:18:24.042+05:30  INFO 27676 --- [FoodGravity-Customer-Backend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-08T00:18:24.061+05:30  INFO 27676 --- [FoodGravity-Customer-Backend] [RMI TCP Connection(92)-10.65.199.119] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T00:18:24.073+05:30  INFO 27676 --- [FoodGravity-Customer-Backend] [RMI TCP Connection(92)-10.65.199.119] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-08T00:18:24.080+05:30  INFO 27676 --- [FoodGravity-Customer-Backend] [RMI TCP Connection(92)-10.65.199.119] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

@@ -16,4 +16,6 @@ public class AdminNotificationRequest {
     private String message;
 
     private String notificationType;
+
+    private String recipientType;
 }

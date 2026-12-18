@@ -12,6 +12,12 @@ public interface NotificationService {
             String notificationType
     );
 
+    List<Notification> createNotificationForAll(
+            String title,
+            String message,
+            String notificationType
+    );
+
     List<Notification> getAllNotifications(Long customerId);
 
     List<Notification> getUnreadNotifications(Long customerId);

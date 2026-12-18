@@ -128,4 +128,32 @@ public class NotificationServiceImpl implements NotificationService {
         return notificationRepository
                 .countByCustomerIdAndIsReadFalse(customerId);
     }
+    
+    @Override
+    public List<Notification> createNotificationForAll(
+            String title,
+            String message,
+            String notificationType) {
+
+        // Retrieve all customers
+        List<User> customers = userRepository.findAll();
+
+        List<Notification> notifications = new java.util.ArrayList<>();
+
+        // Create notification for each customer
+        for (User customer : customers) {
+
+            Notification notification = createNotification(
+                    customer.getId(),
+                    null,
+                    title,
+                    message,
+                    notificationType
+            );
+
+            notifications.add(notification);
+        }
+
+        return notifications;
+    }
 }
